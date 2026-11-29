@@ -1,4 +1,28 @@
-const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
+/**
+ * Resolve API base URL:
+ * - `NEXT_PUBLIC_API_URL`: optional override (split local dev: Next on :3000, API on :8000)
+ * - Browser (deployed): same-origin `""` → `/api/v1/...` via root `vercel.json` rewrite
+ * - Server / SSR: `BACKEND_URL` from Vercel service binding (do not set manually)
+ * - Server / local: `http://localhost:8000`
+ */
+export function getApiBaseUrl(): string {
+  const explicit = process.env.NEXT_PUBLIC_API_URL?.trim();
+  if (explicit) return explicit.replace(/\/$/, "");
+
+  if (typeof window === "undefined") {
+    const bound = process.env.BACKEND_URL?.trim();
+    if (bound) return bound.replace(/\/$/, "");
+    return "http://localhost:8000";
+  }
+
+  const host = window.location.hostname;
+  if (host === "localhost" || host === "127.0.0.1") {
+    return "http://localhost:8000";
+  }
+  return "";
+}
+
+const API_URL = getApiBaseUrl();
 
 export type ScenarioMeta = {
   id: string;

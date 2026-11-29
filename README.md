@@ -30,4 +30,8 @@ npm run dev
 
 Open http://localhost:3000 → **Workspace** or **Start a handoff**.
 
-Default sample template id: `ssi_ahmad_ali`.
+Sample template ids: `ssi_ahmad_ali`, `ssi_hamza_shafique`.
+
+## Vercel (multi-service)
+
+Deploy from the **repository root** (not `frontend/` alone). See [docs/VERCEL_SERVICES.md](docs/VERCEL_SERVICES.md).
