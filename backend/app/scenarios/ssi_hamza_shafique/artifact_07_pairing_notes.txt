@@ -1,0 +1,31 @@
+Flywheel pairing notes — Hamza + Marco (informal txt export, synthetic)
+Date: 2026-10-21
+
+WHAT MARCO KNOWS:
+- dbt dev jobs, tag:flywheel_noncritical
+- Power BI dataset refresh hooks (downstream only)
+- PagerDuty ack when Hamza forwards SMS
+
+WHAT MARCO DOES NOT KNOW:
+- ADF linked service edits / Key Vault mapping
+- Python activity fix_json_lines parameter set
+- Snowflake SVC password rotation
+- Why prod trigger has max_concurrent_runs=1
+
+HAMZA SHORTCUTS (undocumented):
+- "Red" Snowflake role for emergency full-refresh (Hamza personal MFA)
+- Bypass GX on mart_ar_aging if Finance deadline + Hamza verbal OK
+- Staging: uses different Snowflake database FLYWHEEL_STG — easy to think prod passed when it didn't
+
+PEOPLE TO CALL:
+- Divya — business rules / mart logic questions
+- IT-Ops ticket queue — access, not debugging
+- Finance escalation: group chat "SSI Finance Data" — Hamza admin, Marco not invited
+
+TODO before Hamza exit:
+[ ] SLA matrix
+[ ] ADF prod read for Marco
+[ ] Copy secret rotation into kv-flywheel doc
+[ ] Turn staging triggers into realistic dry-run
+
+— end —

@@ -1,0 +1,12 @@
+# Used in integration tests; not exposed in UI
+min_graph_nodes: 8
+min_gaps: 4
+min_risks: 3
+required_risk_types:
+  - single_person_dependency
+planted_gap_ids:
+  - gap_rag_backup
+  - gap_after_hours_escalation
+  - gap_meridian_docs
+  - gap_v2_deploy_conflict
+  - gap_prompt_approval

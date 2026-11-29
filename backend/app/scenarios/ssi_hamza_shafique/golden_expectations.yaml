@@ -1,0 +1,12 @@
+# Used in integration tests; not exposed in UI
+min_graph_nodes: 8
+min_gaps: 4
+min_risks: 3
+required_risk_types:
+  - single_person_dependency
+planted_gap_ids:
+  - gap_etl_oncall_backup
+  - gap_adf_secret_rotation
+  - gap_staging_prod_drift
+  - gap_flywheel_sla_matrix
+  - gap_dbt_test_ownership

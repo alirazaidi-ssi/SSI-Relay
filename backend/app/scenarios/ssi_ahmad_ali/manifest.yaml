@@ -1,0 +1,15 @@
+id: ssi_ahmad_ali
+title: "SSI — CoE AI/ML Principal Engineer departure"
+description: >
+  Fictional demo. Ahmad Ali, Principal Engineer (CoE AI/ML), is resigning.
+  Agents reconstruct platform knowledge from fragmented docs and surface
+  continuity risks before handover.
+company: SSI
+departing_role: Ahmad Ali, Principal Engineer — CoE AI/ML
+artifact_files:
+  - org_context.md
+  - artifact_01_slack_thread.md
+  - artifact_02_partial_runbook.md
+  - artifact_03_email_meridian.md
+  - artifact_04_v2_deploy_notes.md
+  - artifact_05_incident_retro_snippet.md

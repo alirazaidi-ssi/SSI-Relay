@@ -1,0 +1,17 @@
+id: ssi_hamza_shafique
+title: "SSI — Flywheel Senior Engineer departure"
+description: >
+  Fictional demo. Hamza Shafique, Senior Software Engineer on team Flywheel,
+  owns critical ETL paths (Azure Data Factory, dbt, Snowflake). Artifacts mix
+  Slack, email, Teams notes, runbooks, and incident scraps for custom handoffs.
+company: SSI
+departing_role: Hamza Shafique, Senior Software Engineer — Flywheel
+artifact_files:
+  - org_context.md
+  - artifact_01_slack_flywheel_etl.md
+  - artifact_02_partial_runbook_dbt_adf.md
+  - artifact_03_email_revenue_recognition.md
+  - artifact_04_teams_transcript_pipeline_review.md
+  - artifact_05_confluence_legacy_snowpipe.md
+  - artifact_06_incident_late_ar_batch.md
+  - artifact_07_pairing_notes.txt
