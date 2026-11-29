@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import ssiLogo from "@/assets/ssi-logo.png";
 import { BRAND } from "@/lib/brand";
 
 const STEPS = [
@@ -45,7 +46,7 @@ export function LandingPage() {
       <header className="sticky top-0 z-50 border-b border-neutral-800/80 bg-neutral-950/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-3.5">
           <div className="flex items-center gap-3">
-            <Image src="/ssi-logo.png" alt="SSI" width={36} height={36} className="h-9 w-auto" />
+            <Image src={ssiLogo} alt="SSI" width={36} height={36} className="h-9 w-auto" unoptimized />
             <span className="text-sm font-semibold text-white">
               SSI <span className="text-red-500">Relay</span>
             </span>
