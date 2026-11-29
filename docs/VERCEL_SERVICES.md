@@ -45,6 +45,20 @@ vercel dev
 
 Bindings inject `BACKEND_URL` for server-side code; browser calls same-origin `/api`.
 
+## Backend 500: `No module named fastapi`
+
+Vercel installs Python deps from **`backend/requirements.txt`** and/or **`[project].dependencies` in `backend/pyproject.toml`**. If `pyproject.toml` had no `dependencies`, the bundle could deploy without FastAPI.
+
+The `backend` service sets:
+
+```json
+"installCommand": "pip install -r requirements.txt"
+```
+
+After changing deps, redeploy from repo root. Check build logs for the **backend** service and confirm `Installing fastapi`.
+
+Local tests: `pip install -r requirements-dev.txt`
+
 ## Limits
 
 - API sessions are **in-memory** — redeploys clear server state.
